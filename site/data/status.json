@@ -1,9 +1,6 @@
 {
-  "status": "warn",
-  "last_success_utc": "2026-12-28T09:43:19Z",
-  "last_attempt_utc": "2026-12-28T20:24:25Z",
-  "last_error": {
-    "code": 2,
-    "message": "InsufficientDataError — upstream data gap, waiting for next cycle."
-  }
+  "status": "ok",
+  "last_success_utc": "2026-12-29T03:07:45Z",
+  "last_attempt_utc": "2026-12-29T03:07:45Z",
+  "last_error": null
 }
